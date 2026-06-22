@@ -1,0 +1,4 @@
+project_id = "gswbqwxgozcuxbnigkee"
+
+[functions.reset-admin]
+verify_jwt = false
